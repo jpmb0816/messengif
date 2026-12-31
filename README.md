@@ -4,6 +4,8 @@
 
 MessenGIF is a browser extension for Chrome, Brave, Edge and other Chromium browsers (version 111 or later). It adds a GIF button next to the Messenger message box. Pick a GIF and it is attached to your message, ready to send.
 
+<p align="center"><img src="docs/screenshot.png" width="760" alt="The MessenGIF panel open above the message box in a demo chat, showing search results for horse"></p>
+
 ## Features
 
 - One search across KLIPY, GIPHY, OtakuGIFs (anime reactions) and Wikimedia Commons
@@ -56,6 +58,12 @@ When creating a KLIPY key, any key name works, the URL can be your GitHub profil
 New KLIPY and GIPHY keys are each limited to about 100 requests an hour.
 
 **Why not Tenor?** Google shut down the public Tenor API on June 30, 2026.
+
+<details>
+<summary>See the settings page</summary>
+<br>
+<img src="docs/settings.png" width="520" alt="MessenGIF settings with GIF sources, API key fields and the content filter">
+</details>
 
 ### Content filter
 

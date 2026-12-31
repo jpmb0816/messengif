@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Fixed hard-to-read text when hovering over the selected source filter
+- Added screenshots to the README
+
 ## 1.0.0 (2026-12-31)
 
 First release.
