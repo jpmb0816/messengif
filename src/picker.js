@@ -38,11 +38,15 @@ function card(gif) {
     img.style.visibility = '';
     el.style.aspectRatio = `${img.naturalWidth} / ${img.naturalHeight}`;
   };
-  let retries = 2; // busy servers may refuse a few images at first
+  let tries = 0; // busy servers may refuse images at first, so wait longer each time
   img.onerror = () => {
-    if (!retries--) return el.remove();
+    if (++tries > 5) {
+      el.remove();
+      maybeMore(); // fill the gap
+      return;
+    }
     img.style.visibility = 'hidden'; // no broken-image icon while waiting
-    setTimeout(() => { img.src = gif.preview; }, 1500 + Math.random() * 1500);
+    setTimeout(() => { img.src = gif.preview; }, tries * 1000 + Math.random() * 1500);
   };
   pick.title = gif.title;
   pick.onclick = () => choose(gif);

@@ -4,7 +4,7 @@
 
 MessenGIF is a browser extension for Chrome, Brave, Edge and other Chromium browsers (version 111 or later). It adds a GIF button next to the Messenger message box. Pick a GIF and it is attached to your message, ready to send.
 
-<p align="center"><img src="docs/screenshot.png" width="760" alt="The MessenGIF panel open above the message box in a demo chat, showing search results for horse"></p>
+<p align="center"><img src="docs/screenshot.png" width="760" alt="The MessenGIF panel open above the message box in a demo chat, showing anime GIFs for the search happy"></p>
 
 ## Features
 
