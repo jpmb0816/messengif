@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>MessenGIF settings</title>
+<link rel="icon" href="../icons/icon32.png">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="options.css">
+<script type="module" src="options.js"></script>
+</head>
+<body>
+<main>
+  <header><img src="../icons/logo.svg" alt="" width="48" height="48"><div><h1>MessenGIF</h1><p>GIF search for your Messenger chats</p></div></header>
+  <section>
+    <h2>How to use</h2>
+    <ol>
+      <li>Open <a href="https://www.facebook.com/messages/" target="_blank">your Messenger chats</a>. Refresh the page if it was already open.</li>
+      <li>Select the GIF button next to the message box, or press <kbd>Alt</kbd>+<kbd>G</kbd>.</li>
+      <li>Search and select a GIF. It is attached to your message.</li>
+      <li>Press <kbd>Enter</kbd> to send it.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>GIF sources</h2>
+    <p>Anime and Wikimedia work right away. For popular GIFs, add a free KLIPY or GIPHY key.</p>
+    <div id="sources"></div>
+  </section>
+  <section>
+    <h2><label for="safety">Content filter</label></h2>
+    <select id="safety">
+      <option value="strict">Strict: suitable for everyone</option>
+      <option value="moderate">Moderate: recommended</option>
+      <option value="off">Off</option>
+    </select>
+  </section>
+  <section>
+    <h2>Saved GIFs</h2>
+    <div class="row"><button class="btn" id="clearRecents">Clear recent</button><button class="btn" id="clearFavorites">Clear favorites</button></div>
+  </section>
+  <p id="saved" role="status"></p>
+</main>
+</body>
+</html>

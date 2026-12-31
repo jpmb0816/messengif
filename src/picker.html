@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>MessenGIF</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="picker.css">
+<script type="module" src="picker.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <label class="search">
+      <svg class="icon" aria-hidden="true"><use href="../icons/sprite.svg#search"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search GIFs">
+    </label>
+    <nav id="tabs" aria-label="Saved GIFs">
+      <button class="round" data-view="favorites" aria-pressed="false" aria-label="Favorites" title="Favorites"><svg class="icon"><use href="../icons/sprite.svg#star"/></svg></button>
+      <button class="round" data-view="recents" aria-pressed="false" aria-label="Recent" title="Recent"><svg class="icon"><use href="../icons/sprite.svg#clock"/></svg></button>
+    </nav>
+    <button class="round" id="settings" aria-label="Settings" title="Settings"><svg class="icon"><use href="../icons/sprite.svg#settings"/></svg></button>
+    <button class="round" id="close" aria-label="Close" title="Close (Esc)"><svg class="icon"><use href="../icons/sprite.svg#x"/></svg></button>
+  </div>
+  <div id="chips" role="group" aria-label="Filter by source"></div>
+</header>
+<main id="scroll">
+  <div id="setup" hidden><span>Add a free key for more GIFs.</span><button id="addKey">Add key</button></div>
+  <div id="grid"></div>
+  <div id="state" role="status"></div>
+</main>
+<footer id="credit"></footer>
+<div id="toast" role="alert" hidden><span></span><button hidden>Copy link</button></div>
+<div id="busy" hidden><svg class="icon spin"><use href="../icons/sprite.svg#loader-circle"/></svg>Adding GIF…</div>
+</body>
+</html>
